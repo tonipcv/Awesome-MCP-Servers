@@ -1,0 +1,21 @@
+{
+ "server": "Stock Screener by ValuEdge",
+ "checked": "2026-11-30",
+ "tools": [
+  {
+   "name": "screen_stocks",
+   "title": "Screen stocks",
+   "description": "Use this when the user asks to screen supported stocks by valuation, growth, profitability, dividends, size, or quality. Omit market for the existing bounded NYSE/NASDAQ screen; select an explicit exchange (LSE for London, TSX for Toronto, XETRA for Germany, etc.) or GLOBAL for supported worldwide markets. International screening requires an eligible Lite, Premium or Unlimited account. Free and signup Trial are limited to the existing US screening entitlement. Use the exact server-reported coverage or upgrade result; never fall back to U.S. results for an international request. A signed-in ValuEdge account is required and account limits apply. Percentage inputs use decimal fractions (0.15 = 15%). Supported growth controls include revenue, EPS and FCF CAGR, annual/TTM growth and forward revenue/EPS growth; leverage includes Net Debt / EBITDA. CAGR is not a requirement that every individual year grew by the same percentage. Legacy custom screens require at least USD 300 million market capitalization and a valid fair-value estimate. For independent US fundamental screening, choose screen_mode=fundamental (Lite, Premium or Unlimited); no implicit market-cap or fair-value requirement. It checks up to 1,000 indexed matches, with up to 100 (Lite or Premium) or 250 (Unlimited) eligible listings available in pages of 25 or less. If the user requests additional results, continue with only the returned next_cursor as cursor. The next page does not consume a new screen. A null total_matches means incomplete verification. For explicit international/GLOBAL markets, GBP or EUR market-cap bounds are evaluated using verified reference FX for each row's quote date. Legacy and international screens use a 60-candidate window and at most 12 returned rows, so this is not an exhaustive market scan. Fundamental mode has separate coverage and plan limits; never claim market-wide exhaustive coverage. Report applied criteria, available source dates, and missing coverage. Explain why each returned candidate matches using only visible criteria and source dates, then offer at most one optional continuation. Limited previews are valid partial research, not evidence of unreturned matches; only a confirmed plan limit warrants a plan link. This tool returns research data only and cannot place trades or modify accounts.",
+   "inputSchema": {
+    "type": "object",
+    "x-omitted": "schema too large to store"
+   },
+   "annotations": {
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "idempotentHint": true,
+    "openWorldHint": true
+   }
+  }
+ ]
+}
